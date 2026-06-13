@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ServSafe Prep — Pass Your Food Manager Exam, One Question at a Time</title>
+  <meta name="description" content="ServSafe Prep turns food-safety certification into a daily habit. Adaptive practice, missed-question mastery, exam-weighted quizzes, streaks and live progress — built for ServSafe Manager candidates." />
+  <meta name="theme-color" content="#C8202B" />
+  <link rel="icon" href="assets/app-icon.png" />
+  <meta property="og:title" content="ServSafe Prep — Pass your food manager exam, one question at a time" />
+  <meta property="og:description" content="The daily-habit study app for the ServSafe Food Protection Manager Certification." />
+  <meta property="og:image" content="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/app-icon.png" alt="ServSafe Prep icon" />
+        <span>ServSafe Prep</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+          <i data-lucide="sun" class="sun"></i>
+          <i data-lucide="moon" class="moon"></i>
+        </button>
+        <a href="#download" class="btn btn-primary btn-desktop"><i data-lucide="download"></i> Download</a>
+        <button class="hamburger" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Mobile drawer ===== -->
+  <div class="overlay"></div>
+  <aside class="drawer" aria-label="Mobile menu">
+    <button class="drawer-close" aria-label="Close menu"><i data-lucide="x"></i></button>
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="support.html">Support</a>
+    <a href="#download" class="btn btn-primary"><i data-lucide="download"></i> Download</a>
+  </aside>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-mesh"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow reveal"><span class="dot"></span> Built for the ServSafe Manager exam</span>
+          <h1 class="reveal d1">Pass your food manager exam, <span class="grad">one question at a time.</span></h1>
+          <p class="lead reveal d2">Build the daily habit that turns practice into progress. Adaptive quizzes, missed-question mastery, and live stats — so you walk into the testing center calm and ready.</p>
+          <div class="hero-cta reveal d3">
+            <div class="store-badges" id="download">
+              <a href="#" class="store-badge" aria-label="Download on the App Store">
+                <i data-lucide="apple"></i>
+                <span><span class="sb-small">Download on the</span><span class="sb-big">App Store</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="hero-meta reveal d4">
+            <div class="stat"><div class="num">8</div><div class="lbl">food-safety domains</div></div>
+            <div class="stat"><div class="num">1,000+</div><div class="lbl">practice questions</div></div>
+            <div class="stat"><div class="num">4.9★</div><div class="lbl">average rating</div></div>
+          </div>
+        </div>
+
+        <!-- Phone mockup -->
+        <div class="phone-wrap reveal d2">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="ps-head">
+                <div class="ps-greet">Good morning, Maya</div>
+                <div class="ps-title">ServSafe Prep</div>
+              </div>
+              <div class="ps-streak">
+                <div>
+                  <div class="big">23</div>
+                  <div class="lbl">day streak</div>
+                </div>
+                <div class="ps-days">
+                  <span class="on"></span><span class="on"></span><span class="on"></span>
+                  <span class="on"></span><span class="on"></span><span class="on"></span><span></span>
+                </div>
+              </div>
+              <div class="ps-cards">
+                <div class="ps-card" style="background:#FBD9DB">
+                  <div class="ic" style="background:#C8202B;color:#fff"><i data-lucide="zap"></i></div>
+                  <div class="t">Quick 10</div><div class="s">Under 90s</div>
+                </div>
+                <div class="ps-card" style="background:#FFE3B5">
+                  <div class="ic" style="background:#D9831A;color:#fff"><i data-lucide="timer"></i></div>
+                  <div class="t">Timed Quiz</div><div class="s">Exam pace</div>
+                </div>
+                <div class="ps-card" style="background:#FFD4D1">
+                  <div class="ic" style="background:#D03A36;color:#fff"><i data-lucide="rotate-ccw"></i></div>
+                  <div class="t">Missed</div><div class="s">Master gaps</div>
+                </div>
+                <div class="ps-card" style="background:#C2EFDF">
+                  <div class="ic" style="background:#0E9B7E;color:#fff"><i data-lucide="bookmark"></i></div>
+                  <div class="t">Collected</div><div class="s">Saved Qs</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ps-floating fl-1">
+            <div class="ring"><i>82%</i></div>
+            <div><div class="num">Ready score</div><div class="lbl">trending up</div></div>
+          </div>
+          <div class="ps-floating fl-2">
+            <div class="ic" style="width:38px;height:38px;border-radius:11px;background:#FFE3B5;color:#B8740F;display:grid;place-items:center"><i data-lucide="calendar-check"></i></div>
+            <div><div class="num">18 days</div><div class="lbl">until exam</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Social proof ===== -->
+    <section class="proof">
+      <div class="container proof-inner">
+        <div class="proof-stars">
+          <span class="stars">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </span>
+          <span class="proof-text"><strong>4.9 / 5</strong> from candidates who got certified</span>
+        </div>
+        <div class="proof-logos">
+          <span>Exam-aligned</span>
+          <span>•</span>
+          <span>10,000+ studying today</span>
+          <span>•</span>
+          <span>iPhone &amp; iPad</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="kicker">Everything you need</div>
+          <h2>Study smarter, not longer</h2>
+          <p>Six tools designed around the real reasons candidates stall — no time, forgotten material, and exam-day nerves.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal d1">
+            <div class="fi red"><i data-lucide="layout-grid"></i></div>
+            <h3>Exam-weighted quizzes</h3>
+            <p>Daily sets mirror the real ServSafe Manager blueprint across all 8 food-safety domains — you practice the test you'll actually sit.</p>
+          </div>
+          <div class="feature-card reveal d2">
+            <div class="fi coral"><i data-lucide="rotate-ccw"></i></div>
+            <h3>Missed-question mastery</h3>
+            <p>Every question you get wrong comes back until it sticks. Stop losing points to the same mistakes again and again.</p>
+          </div>
+          <div class="feature-card reveal d3">
+            <div class="fi gold"><i data-lucide="timer"></i></div>
+            <h3>Quick 10, under 90s</h3>
+            <p>Bite-size timed rounds for the gaps in your shift. Practice on a break, between the lunch and dinner rush, or on the bus home.</p>
+          </div>
+          <div class="feature-card reveal d1">
+            <div class="fi teal"><i data-lucide="flame"></i></div>
+            <h3>Streaks &amp; countdown</h3>
+            <p>A visible daily streak plus an exam-date countdown keep the habit alive — momentum you can actually feel.</p>
+          </div>
+          <div class="feature-card reveal d2">
+            <div class="fi violet"><i data-lucide="bar-chart-3"></i></div>
+            <h3>Live progress stats</h3>
+            <p>Score trends and domain breakdowns show exactly where you stand and which topics need another pass.</p>
+          </div>
+          <div class="feature-card reveal d3">
+            <div class="fi sky"><i data-lucide="bookmark"></i></div>
+            <h3>Bookmarks &amp; review</h3>
+            <p>Star tricky questions and revisit clear explanations any time. Build a personal study set that grows with you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Big visual split 1 ===== -->
+    <section class="section" style="background:var(--bg-alt)">
+      <div class="container split">
+        <div class="split-text reveal">
+          <div class="kicker">Adaptive practice</div>
+          <h2>Focus on what's actually holding you back</h2>
+          <p>ServSafe Prep watches which domains slip and quietly brings them back. No guessing, no busywork — just the questions that move your score.</p>
+          <ul class="check-list">
+            <li><span class="ck"><i data-lucide="check"></i></span> Weak areas resurface automatically until mastered</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> Every answer comes with a clear explanation</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> Test mode recreates real exam conditions</li>
+          </ul>
+        </div>
+        <div class="split-visual reveal d2">
+          <div class="visual-card">
+            <div class="bar-row"><span class="bl">Temp control</span><div class="bar-track"><div class="bar-fill" data-w="88%"></div></div><span class="bv">88%</span></div>
+            <div class="bar-row"><span class="bl">Cross-contam</span><div class="bar-track"><div class="bar-fill" data-w="72%"></div></div><span class="bv">72%</span></div>
+            <div class="bar-row"><span class="bl">Hygiene</span><div class="bar-track"><div class="bar-fill" data-w="94%"></div></div><span class="bv">94%</span></div>
+            <div class="bar-row"><span class="bl">Flow of food</span><div class="bar-track"><div class="bar-fill" data-w="61%"></div></div><span class="bv">61%</span></div>
+            <div class="bar-row"><span class="bl">Cleaning</span><div class="bar-track"><div class="bar-fill" data-w="80%"></div></div><span class="bv">80%</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Big visual split 2 ===== -->
+    <section class="section">
+      <div class="container split alt">
+        <div class="split-text reveal d2">
+          <div class="kicker">Habit by design</div>
+          <h2>Ten minutes a day beats a panicked all-nighter</h2>
+          <p>Cramming spikes anxiety and fades fast. ServSafe Prep spreads practice into small, repeatable reps so the material — and your confidence — compounds.</p>
+          <ul class="check-list">
+            <li><span class="ck"><i data-lucide="check"></i></span> Gentle daily reminders, never naggy</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> Streaks reward consistency, not marathons</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> Countdown keeps your exam date in sight</li>
+          </ul>
+        </div>
+        <div class="split-visual reveal">
+          <div class="visual-card" style="text-align:center">
+            <div style="font-family:var(--font-display);font-weight:700;font-size:3.4rem;background:linear-gradient(120deg,var(--red),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">23</div>
+            <div style="color:var(--muted);margin-bottom:20px">day streak — keep it alive</div>
+            <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--gold-soft);display:grid;place-items:center;color:#7a5a08"><i data-lucide="check" style="width:15px;height:15px"></i></span>
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--gold-soft);display:grid;place-items:center;color:#7a5a08"><i data-lucide="check" style="width:15px;height:15px"></i></span>
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--gold-soft);display:grid;place-items:center;color:#7a5a08"><i data-lucide="check" style="width:15px;height:15px"></i></span>
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--gold-soft);display:grid;place-items:center;color:#7a5a08"><i data-lucide="check" style="width:15px;height:15px"></i></span>
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--gold-soft);display:grid;place-items:center;color:#7a5a08"><i data-lucide="check" style="width:15px;height:15px"></i></span>
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--red);display:grid;place-items:center;color:#fff"><i data-lucide="star" style="width:15px;height:15px"></i></span>
+              <span style="width:30px;height:30px;border-radius:9px;background:var(--border)"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section" id="how" style="background:var(--bg-alt)">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="kicker">How it works</div>
+          <h2>From overwhelmed to exam-ready in three steps</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal d1">
+            <div class="n">1</div>
+            <h3>Set your exam date</h3>
+            <p>Tell ServSafe Prep when you test. We build a countdown and pace your daily practice around it.</p>
+          </div>
+          <div class="step reveal d2">
+            <div class="n">2</div>
+            <h3>Practice every day</h3>
+            <p>Knock out a Quick 10 or a full session. Missed questions keep coming back until they're locked in.</p>
+          </div>
+          <div class="step reveal d3">
+            <div class="n">3</div>
+            <h3>Watch your score climb</h3>
+            <p>Live stats reveal your readiness by domain, so you know — not hope — you're prepared on the day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Screenshot gallery ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="kicker">A look inside</div>
+          <h2>Clean, calm, and built for focus</h2>
+          <p>No clutter, no distractions — just you and the next question.</p>
+        </div>
+      </div>
+      <div class="container reveal d1">
+        <div class="gallery">
+          <div class="shot">
+            <div class="shot-inner">
+              <div class="sh-title">Today</div>
+              <div class="sh-sub">Daily session · 12 of 100</div>
+              <span class="sh-pill" style="background:#FBD9DB;color:#9E1620">Temp control</span>
+              <div class="sh-q">What is the minimum internal cooking temperature for poultry?</div>
+              <div class="sh-opt correct"><span class="rb"></span> 165°F (74°C)</div>
+              <div class="sh-opt"><span class="rb"></span> 145°F (63°C)</div>
+              <div class="sh-opt"><span class="rb"></span> 135°F (57°C)</div>
+            </div>
+          </div>
+          <div class="shot">
+            <div class="shot-inner">
+              <div class="sh-title">Your Stats</div>
+              <div class="sh-sub">Last 30 days</div>
+              <div style="display:flex;align-items:flex-end;gap:6px;height:90px;margin:8px 0">
+                <div style="flex:1;height:40%;background:var(--red-soft);border-radius:5px"></div>
+                <div style="flex:1;height:55%;background:var(--red-soft);border-radius:5px"></div>
+                <div style="flex:1;height:48%;background:var(--red-soft);border-radius:5px"></div>
+                <div style="flex:1;height:70%;background:var(--red);border-radius:5px"></div>
+                <div style="flex:1;height:82%;background:var(--red);border-radius:5px"></div>
+                <div style="flex:1;height:90%;background:var(--teal);border-radius:5px"></div>
+              </div>
+              <div class="sh-q">Ready score <strong style="color:var(--teal)">82%</strong> — up 14 points this month.</div>
+            </div>
+          </div>
+          <div class="shot">
+            <div class="shot-inner">
+              <div class="sh-title">Missed</div>
+              <div class="sh-sub">14 questions to master</div>
+              <span class="sh-pill" style="background:#FFD4D1;color:#D03A36">Adaptive</span>
+              <div class="sh-q">Questions you've missed come back here until you've got them right twice.</div>
+              <div class="sh-opt"><span class="rb"></span> Review explanation</div>
+              <div class="sh-opt correct"><span class="rb"></span> Try again</div>
+            </div>
+          </div>
+          <div class="shot">
+            <div class="shot-inner">
+              <div class="sh-title">Exam Day</div>
+              <div class="sh-sub">Your countdown</div>
+              <div style="text-align:center;margin:14px 0">
+                <div style="font-family:var(--font-display);font-weight:700;font-size:2.6rem;color:var(--red)">18</div>
+                <div style="font-size:11px;color:var(--muted)">days to go</div>
+              </div>
+              <span class="sh-pill" style="background:#FFE3B5;color:#B8740F">On track</span>
+              <div class="sh-q">You're practicing ahead of pace. Keep the streak alive.</div>
+            </div>
+          </div>
+          <div class="shot">
+            <div class="shot-inner">
+              <div class="sh-title">Collected</div>
+              <div class="sh-sub">Your saved questions</div>
+              <span class="sh-pill" style="background:#C2EFDF;color:#0B7C63">Bookmarks</span>
+              <div class="sh-opt"><span class="rb"></span> The temperature danger zone</div>
+              <div class="sh-opt"><span class="rb"></span> Proper handwashing steps</div>
+              <div class="sh-opt"><span class="rb"></span> Cooling time and temp limits</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section" id="testimonials" style="background:var(--bg-alt)">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="kicker">Loved by candidates</div>
+          <h2>From panic to passed</h2>
+        </div>
+        <div class="testi-grid">
+          <div class="testi reveal d1">
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+            <p class="quote">"I went from panic to a daily 10-minute habit. I actually felt ready — and I passed the manager exam first try."</p>
+            <div class="who">
+              <span class="avatar" style="background:linear-gradient(135deg,#C8202B,#9E1620)">M</span>
+              <div><div class="nm">Maya R.</div><div class="rl">Restaurant Manager</div></div>
+            </div>
+          </div>
+          <div class="testi reveal d2">
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+            <p class="quote">"Missed mode is the difference. I stopped losing points to the same temperature questions and my score finally moved."</p>
+            <div class="who">
+              <span class="avatar" style="background:linear-gradient(135deg,#1FA37A,#0B7C63)">E</span>
+              <div><div class="nm">Eren K.</div><div class="rl">Kitchen Supervisor</div></div>
+            </div>
+          </div>
+          <div class="testi reveal d3">
+            <span class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+            <p class="quote">"Quick 10 between shifts. My streak is 23 days — I just don't break it. Studying finally feels doable."</p>
+            <div class="who">
+              <span class="avatar" style="background:linear-gradient(135deg,#E8842E,#B8740F)">L</span>
+              <div><div class="nm">Lina S.</div><div class="rl">Culinary student</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="kicker">Questions</div>
+          <h2>Frequently asked</h2>
+        </div>
+        <div class="faq reveal d1">
+          <div class="faq-item">
+            <button class="faq-q">What exam does ServSafe Prep prepare me for? <i data-lucide="chevron-down" class="chev"></i></button>
+            <div class="faq-a"><div class="faq-a-inner">ServSafe Prep is built for the ServSafe Food Protection Manager Certification exam. Our question distribution mirrors the official food-safety domains — from contamination and personal hygiene to the flow of food, cleaning, and food-safety management systems.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How much time do I need each day? <i data-lucide="chevron-down" class="chev"></i></button>
+            <div class="faq-a"><div class="faq-a-inner">As little as ten minutes. A Quick 10 round takes under 90 seconds per question, and you can always do a longer session when you have time. Consistency matters more than marathon study days.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How does the missed-questions mode work? <i data-lucide="chevron-down" class="chev"></i></button>
+            <div class="faq-a"><div class="faq-a-inner">Any question you answer incorrectly is added to your Missed pool and resurfaces in future sessions until you've answered it correctly. It's the single fastest way to close knowledge gaps.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Does it work offline? <i data-lucide="chevron-down" class="chev"></i></button>
+            <div class="faq-a"><div class="faq-a-inner">Yes. Your question bank and progress are stored on your device, so you can practice in the walk-in cooler, on the subway, or anywhere without a connection.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Is ServSafe Prep free? <i data-lucide="chevron-down" class="chev"></i></button>
+            <div class="faq-a"><div class="faq-a-inner">You can start practicing for free. An optional auto-renewing subscription unlocks the full question bank, unlimited timed quizzes, and advanced stats. The subscription is billed through the Apple App Store and can be managed or cancelled anytime in your Apple ID settings.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Which devices are supported? <i data-lucide="chevron-down" class="chev"></i></button>
+            <div class="faq-a"><div class="faq-a-inner">ServSafe Prep is available on the App Store for iPhone and iPad. Your streak, bookmarks, and progress stay with the device you study on.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Final CTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Your exam date isn't moving.<br>Your prep can start today.</h2>
+          <p>Join thousands of candidates building the daily habit that turns practice into a pass.</p>
+          <div class="store-badges">
+            <a href="#" class="store-badge" aria-label="Download on the App Store">
+              <i data-lucide="apple"></i>
+              <span><span class="sb-small">Download on the</span><span class="sb-big">App Store</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="assets/app-icon.png" alt="ServSafe Prep icon" />
+            <span>ServSafe Prep</span>
+          </a>
+          <p>The daily-habit study app for the ServSafe Food Protection Manager Certification. Pass your exam, one question at a time.</p>
+          <div class="footer-social">
+            <a href="mailto:aslansyt1@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#download">Download</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="support.html">Help Center</a>
+          <a href="support.html#contact">Contact us</a>
+          <a href="index.html#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> ServSafe Prep. All rights reserved.</span>
+        <span class="made">Not affiliated with the National Restaurant Association or ServSafe®. Made with <i data-lucide="heart"></i> for food safety pros.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
